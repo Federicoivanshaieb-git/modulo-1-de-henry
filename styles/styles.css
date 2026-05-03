@@ -1,0 +1,199 @@
+
+
+/* --- RESET Y VARIABLES --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #4f46e5;      /* Azul vibrante */
+    --bg-color: #f1f5f9;           /* Gris muy claro */
+    --text-dark: #0f172a;          /* Azul oscuro casi negro */
+    --card-bg: #ffffff;
+    --input-focus-bg: #eff6ff;     /* Azul muy tenue para focus */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* --- HEADER --- */
+header {
+    background-color: var(--text-dark);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- SECCIÓN SOBRE MÍ --- */
+#aboutMe article {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+#aboutMe img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+}
+
+#aboutMe h2 {
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+/* --- SECCIÓN TECNOLOGÍAS --- */
+#techFav {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+#techFav h2 {
+    margin-bottom: 30px;
+}
+
+/* Layout de las tarjetas de tech */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    width: 120px;
+    margin: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+/* --- FORMULARIO LLAMATIVO --- */
+#actFav {
+    margin-bottom: 80px;
+}
+
+#actFav h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#activityForm {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    border-top: 8px solid var(--primary-color); /* Franja de color arriba */
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#activityForm label {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Estilo de los Inputs */
+#activityForm input {
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #f8fafc;
+    transition: all 0.3s ease;
+    outline: none;
+}
+#activityForm button{
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    padding: .50rem;
+}
+
+/* Estado de foco: Cuando el usuario escribe */
+#activityForm input:focus {
+    border-color: var(--primary-color);
+    background-color: var(--input-focus-bg);
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15);
+    transform: translateY(-2px); /* Pequeña elevación */
+}
+
+#activityForm input::placeholder {
+    color: #94a3b8;
+}
+
+/* Espacio para las tarjetas que crearás con JS */
+#activitiesContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+/* --- MEDIA QUERIES --- */
+
+/* Pantallas medianas (Tablets) */
+@media (min-width: 768px) {
+    #aboutMe article {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    #aboutMe img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+/* Pantallas pequeñas (Móviles) */
+@media (max-width: 480px) {
+    #activityForm {
+        padding: 25px 20px;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+}

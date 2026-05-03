@@ -1,0 +1,53 @@
+/* Modern CSS Reset */
+
+/* 1. Cambiamos el box-sizing a border-box para facilitar el cálculo de tamaños */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Quitamos los márgenes por defecto de los elementos que suelen estorbar */
+* {
+    margin: 0;
+    padding: 0;
+    font: inherit;
+}
+
+/* 3. Configuramos el cuerpo para una mejor experiencia de lectura y scroll */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeSpeed;
+}
+
+/* 4. Hacemos que las imágenes y videos sean responsivos por defecto */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 5. Quitamos los estilos de lista (puedes comentarlo si prefieres mantener los puntos) */
+ul, ol {
+  list-style: none;
+}
+
+/* 6. Mejoramos la apariencia de los enlaces */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 7. Evitamos que las tablas tengan espacios extraños */
+table {
+  border-collapse: collapse;
+}
+
+/* 8. Aseguramos que los botones y inputs no hereden estilos raros de SO */
+button, input, select, textarea {
+  background: transparent;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+}

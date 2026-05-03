@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>proyecto Shaieb M1</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+<header><h1>Proyecto M1</h1></header>
+<main class="container">
+
+    <!--aboutme-->
+    <section class="section" id="aboutMe">
+        <article>
+        <img src="./assets/img/fede.jfif" alt="fede">
+        <div>
+        <h2>Sobre Mi</h2>
+        <p>Mi nombre es Federico shaieb y soy un cientifico de datos , estudiante de Programación en Henry y lic.Sistemas de la informacion en la UNPAZ, con base en Los Cardales.</p></div>
+        </article>
+    </section>
+
+    <!--techfavs-->
+
+    <section class="section" id="techFav">
+        <h2>Mis Tecnologias Favoritas</h2>
+        <article class="card">
+            <img src="./assets/img/javascript.svg" alt="javascript">
+            <span>
+                Javascript
+            </span>
+        </article>
+        <article class="card">
+            <img src="./assets/img/html.svg" alt="html">
+            <span>
+                HTML
+            </span>
+        </article>
+        <article class="card">
+            <img src="./assets/img/css.svg" alt="css">
+            <span>
+                CSS
+            </span>
+        </article>
+    </section>
+
+    <!--actfavs-->
+
+    <section class="section" id="actFav">
+        <h2>Mis Actividades Favoritas</h2>
+        <form class="activityu-form" id="activityForm">
+            <label >
+                Titulo: <input type="text" placeholder="Ej: Ir a nadar" id="title">
+            </label>
+            <label >
+                Descripcion: <input type="textarea" placeholder="Ej: Escribe una breve descripcion" id="descripcion">
+            </label>
+            <label >
+                URL de Imagen: <input type="url" placeholder="Ej: htpps://..." id="image" >
+            </label>
+            <button id="add">Crear Actividad</button>
+        </form>
+        <div class="containerCards" id="activitiesContainer"></div>
+    </section>
+</main>
+<footer></footer>
+<script src="./scripts/index.js"></script>
+</body>
+</html>
