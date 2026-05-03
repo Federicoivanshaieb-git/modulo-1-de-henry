@@ -41,7 +41,7 @@ En este módulo me enfoqué en la transición de programador básico a desarroll
 
 1. **Clonar el repositorio**:
    ```bash
-   git clone [https://github.com/Federicoivanshaieb-git/modulo-1-de-henry.git](https://github.com/Federicoivanshaieb-git/modulo-1-de-henry.git)
+   git clone [https://github.com/Federicoivanshaieb-git/modulo-1-de-henry.git]
 Instalar dependencias:
 
 ``` npm install```
